@@ -1,0 +1,1792 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casa Yapeyú · Cerrajería en Villa Pueyrredón · 3 generaciones de oficio</title>
+    <meta name="description" content="Cerrajería de confianza en Villa Pueyrredón. Agente oficial Multilock y Panzer. Aperturas judiciales, cerraduras de alta seguridad, copias de llaves. ⭐ 4.8 con 165 reseñas.">
+    
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23223A5E'/%3E%3Cpath d='M30 35 L50 22 L70 35 L70 70 L30 70 Z' fill='none' stroke='%23D4A36F' stroke-width='4'/%3E%3Ccircle cx='50' cy='52' r='5' fill='%23D4A36F'/%3E%3Crect x='48' y='52' width='4' height='14' fill='%23D4A36F'/%3E%3C/svg%3E">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --navy: #1E3A5F;
+            --navy-deep: #142B45;
+            --navy-soft: #2A4775;
+            --terracotta: #C77D5C;
+            --terracotta-deep: #A56142;
+            --tan: #D4A36F;
+            --tan-soft: #E8C9A8;
+            --cream: #FAF5EC;
+            --cream-warm: #F2E9D8;
+            --paper: #FFFEF9;
+            --ink: #1F2937;
+            --ink-soft: #4A5568;
+            --ink-mute: #8B95A3;
+            --green: #25D366;
+            --gold: #C8A356;
+        }
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: var(--paper);
+            color: var(--ink);
+            line-height: 1.65;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: 'Lora', serif;
+            font-weight: 600;
+            letter-spacing: -0.015em;
+            line-height: 1.2;
+            color: var(--navy);
+        }
+        
+        a { color: inherit; text-decoration: none; }
+        
+        /* === HEADER === */
+        header {
+            position: fixed;
+            top: 0; left: 0; right: 0;
+            z-index: 100;
+            background: rgba(255, 254, 249, 0.94);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid rgba(30, 58, 95, 0.08);
+        }
+        
+        .header-inner {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 16px 28px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+        
+        .brand-mark {
+            width: 50px;
+            height: 50px;
+            background: var(--navy);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid var(--tan);
+            position: relative;
+        }
+        
+        .brand-mark svg {
+            width: 24px;
+            height: 24px;
+            stroke: var(--tan);
+        }
+        
+        .brand-text { line-height: 1.15; }
+        
+        .brand-name {
+            font-family: 'Lora', serif;
+            font-weight: 700;
+            font-size: 1.3rem;
+            color: var(--navy);
+            font-style: italic;
+        }
+        
+        .brand-tag {
+            font-size: 0.72rem;
+            color: var(--terracotta-deep);
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.18em;
+            margin-top: 3px;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 32px;
+            align-items: center;
+        }
+        
+        nav a {
+            font-size: 0.94rem;
+            font-weight: 500;
+            color: var(--ink-soft);
+            transition: color 0.2s;
+        }
+        
+        nav a:hover { color: var(--terracotta-deep); }
+        
+        .header-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            background: var(--green);
+            color: var(--paper) !important;
+            padding: 11px 22px;
+            border-radius: 100px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 18px rgba(37, 211, 102, 0.25);
+        }
+        
+        .header-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 24px rgba(37, 211, 102, 0.35);
+        }
+        
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 8px;
+            color: var(--navy);
+        }
+        
+        /* === HERO === */
+        .hero {
+            min-height: 100vh;
+            padding: 130px 28px 90px;
+            position: relative;
+            overflow: hidden;
+            background:
+                radial-gradient(ellipse at 90% 10%, rgba(212, 163, 111, 0.1) 0%, transparent 50%),
+                radial-gradient(ellipse at 10% 90%, rgba(199, 125, 92, 0.08) 0%, transparent 50%),
+                var(--cream);
+        }
+        
+        .hero-grid {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.05fr 1fr;
+            gap: 80px;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            background: rgba(199, 125, 92, 0.1);
+            border: 1px solid rgba(199, 125, 92, 0.25);
+            padding: 8px 18px;
+            border-radius: 100px;
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 0.18em;
+            color: var(--terracotta-deep);
+            font-weight: 600;
+            margin-bottom: 28px;
+        }
+        
+        .hero-eyebrow::before {
+            content: '◆';
+            color: var(--tan);
+        }
+        
+        .hero h1 {
+            font-size: clamp(2.6rem, 6vw, 4.6rem);
+            color: var(--navy);
+            margin-bottom: 26px;
+            line-height: 1.05;
+            font-weight: 700;
+        }
+        
+        .hero h1 em {
+            font-style: italic;
+            color: var(--terracotta-deep);
+            font-weight: 400;
+        }
+        
+        .hero p.lead {
+            font-size: 1.18rem;
+            color: var(--ink-soft);
+            margin-bottom: 38px;
+            max-width: 540px;
+            line-height: 1.65;
+        }
+        
+        .hero-actions {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+            margin-bottom: 50px;
+        }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 16px 30px;
+            border-radius: 6px;
+            font-size: 0.98rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            border: 2px solid;
+            font-family: inherit;
+            cursor: pointer;
+        }
+        
+        .btn-primary {
+            background: var(--navy);
+            color: var(--cream);
+            border-color: var(--navy);
+        }
+        
+        .btn-primary:hover {
+            background: var(--navy-deep);
+            border-color: var(--navy-deep);
+            transform: translateY(-2px);
+            box-shadow: 0 14px 32px rgba(30, 58, 95, 0.25);
+        }
+        
+        .btn-whatsapp {
+            background: var(--green);
+            color: var(--paper);
+            border-color: var(--green);
+        }
+        
+        .btn-whatsapp:hover {
+            background: #1ebe5a;
+            border-color: #1ebe5a;
+            transform: translateY(-2px);
+            box-shadow: 0 14px 32px rgba(37, 211, 102, 0.3);
+        }
+        
+        .btn-outline {
+            background: transparent;
+            color: var(--navy);
+            border-color: var(--navy);
+        }
+        
+        .btn-outline:hover {
+            background: var(--navy);
+            color: var(--cream);
+        }
+        
+        /* Hero badges */
+        .hero-badges {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+            padding-top: 35px;
+            border-top: 1px solid rgba(30, 58, 95, 0.12);
+        }
+        
+        .hero-badge {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px 18px;
+            background: var(--paper);
+            border-radius: 8px;
+            border: 1px solid rgba(30, 58, 95, 0.08);
+            box-shadow: 0 2px 8px rgba(30, 58, 95, 0.04);
+        }
+        
+        .badge-icon {
+            width: 36px;
+            height: 36px;
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-soft) 100%);
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        
+        .badge-icon svg {
+            width: 18px;
+            height: 18px;
+            stroke: var(--tan);
+        }
+        
+        .badge-text {
+            line-height: 1.15;
+        }
+        
+        .badge-title {
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: var(--navy);
+            display: block;
+        }
+        
+        .badge-sub {
+            font-size: 0.74rem;
+            color: var(--ink-mute);
+            display: block;
+            margin-top: 2px;
+        }
+        
+        /* Hero visual */
+        .hero-visual {
+            position: relative;
+            aspect-ratio: 4/5;
+        }
+        
+        .hero-card-main {
+            position: absolute;
+            inset: 0;
+            background:
+                linear-gradient(135deg, var(--navy) 0%, var(--navy-deep) 100%);
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 30px 80px rgba(30, 58, 95, 0.3);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 36px;
+        }
+        
+        .hero-card-main::before {
+            content: '';
+            position: absolute;
+            inset: 16px;
+            border: 1px solid rgba(212, 163, 111, 0.25);
+            border-radius: 10px;
+            pointer-events: none;
+        }
+        
+        .hero-card-tag {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.25em;
+            color: var(--tan);
+            font-weight: 600;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero-card-center {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            flex: 1;
+            padding: 24px 0;
+        }
+        
+        .key-illustration {
+            width: 65%;
+            max-width: 240px;
+            margin-bottom: 24px;
+            opacity: 0.95;
+        }
+        
+        .key-illustration svg {
+            width: 100%;
+            height: auto;
+            stroke: var(--tan);
+            filter: drop-shadow(0 0 30px rgba(212, 163, 111, 0.3));
+        }
+        
+        .hero-card-quote {
+            font-family: 'Lora', serif;
+            font-style: italic;
+            color: var(--cream);
+            font-size: 1.1rem;
+            line-height: 1.5;
+            max-width: 280px;
+            margin-bottom: 14px;
+        }
+        
+        .hero-card-quote-author {
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: var(--tan);
+            font-weight: 600;
+        }
+        
+        .hero-card-bottom {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: rgba(212, 163, 111, 0.6);
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero-medal {
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            background: var(--terracotta);
+            color: var(--cream);
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            box-shadow: 0 14px 40px rgba(199, 125, 92, 0.4);
+            z-index: 5;
+            border: 4px solid var(--cream);
+        }
+        
+        .medal-num {
+            font-family: 'Lora', serif;
+            font-style: italic;
+            font-weight: 700;
+            font-size: 1.6rem;
+            line-height: 1;
+        }
+        
+        .medal-text {
+            font-size: 0.6rem;
+            text-transform: uppercase;
+            letter-spacing: 0.16em;
+            margin-top: 4px;
+            font-weight: 600;
+            line-height: 1.2;
+        }
+        
+        /* === SECTIONS === */
+        section {
+            padding: 110px 28px;
+        }
+        
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+        
+        .section-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2em;
+            color: var(--terracotta-deep);
+            font-weight: 600;
+            margin-bottom: 18px;
+        }
+        
+        .section-eyebrow::before {
+            content: '◆';
+            color: var(--tan);
+        }
+        
+        .section-title {
+            font-size: clamp(2.2rem, 4.5vw, 3.4rem);
+            color: var(--navy);
+            margin-bottom: 22px;
+            line-height: 1.1;
+            font-weight: 700;
+        }
+        
+        .section-title em {
+            font-style: italic;
+            color: var(--terracotta-deep);
+            font-weight: 400;
+        }
+        
+        .section-lead {
+            font-size: 1.08rem;
+            color: var(--ink-soft);
+            max-width: 620px;
+            line-height: 1.65;
+        }
+        
+        .section-header {
+            text-align: center;
+            max-width: 760px;
+            margin: 0 auto 70px;
+        }
+        
+        .section-header .section-eyebrow {
+            justify-content: center;
+        }
+        
+        .section-header .section-lead {
+            margin: 0 auto;
+        }
+        
+        /* === HERITAGE === */
+        .heritage {
+            background: var(--cream-warm);
+            border-top: 1px solid rgba(30, 58, 95, 0.08);
+            border-bottom: 1px solid rgba(30, 58, 95, 0.08);
+        }
+        
+        .heritage-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.15fr;
+            gap: 80px;
+            align-items: center;
+        }
+        
+        .heritage-visual {
+            position: relative;
+            aspect-ratio: 1;
+        }
+        
+        .heritage-frame {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-deep) 100%);
+            border-radius: 12px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 25px 60px rgba(30, 58, 95, 0.18);
+        }
+        
+        .heritage-frame::before {
+            content: '';
+            position: absolute;
+            inset: 14px;
+            border: 1px solid rgba(212, 163, 111, 0.25);
+            border-radius: 8px;
+        }
+        
+        .heritage-emblem {
+            text-align: center;
+            color: var(--tan);
+            position: relative;
+            z-index: 2;
+            padding: 40px;
+        }
+        
+        .heritage-emblem .big {
+            font-family: 'Lora', serif;
+            font-style: italic;
+            font-weight: 700;
+            font-size: 8rem;
+            line-height: 1;
+            color: var(--tan);
+        }
+        
+        .heritage-emblem .name {
+            font-family: 'Lora', serif;
+            font-style: italic;
+            font-size: 1.6rem;
+            color: var(--cream);
+            margin-top: 12px;
+        }
+        
+        .heritage-emblem .est {
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 0.3em;
+            color: var(--tan);
+            font-weight: 600;
+            margin-top: 16px;
+        }
+        
+        .heritage-text .lead {
+            font-size: 1.18rem;
+            color: var(--navy);
+            margin-bottom: 22px;
+            line-height: 1.65;
+            font-weight: 500;
+            font-family: 'Lora', serif;
+            font-style: italic;
+        }
+        
+        .heritage-text p {
+            color: var(--ink-soft);
+            font-size: 1.02rem;
+            margin-bottom: 18px;
+            line-height: 1.75;
+        }
+        
+        .pillars {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+            margin-top: 36px;
+        }
+        
+        .pillar {
+            background: var(--paper);
+            padding: 22px 20px;
+            border-radius: 8px;
+            border-left: 3px solid var(--terracotta);
+            transition: all 0.3s ease;
+        }
+        
+        .pillar:hover {
+            transform: translateX(4px);
+            box-shadow: 0 8px 20px rgba(30, 58, 95, 0.06);
+        }
+        
+        .pillar-icon {
+            width: 32px;
+            height: 32px;
+            background: var(--cream-warm);
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 12px;
+        }
+        
+        .pillar-icon svg {
+            width: 16px;
+            height: 16px;
+            stroke: var(--terracotta-deep);
+        }
+        
+        .pillar h4 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.98rem;
+            font-weight: 700;
+            color: var(--navy);
+            margin-bottom: 6px;
+        }
+        
+        .pillar p {
+            font-size: 0.88rem;
+            color: var(--ink-soft);
+            line-height: 1.55;
+            margin: 0;
+        }
+        
+        /* === CERTIFICATIONS === */
+        .certs {
+            background: var(--paper);
+            padding: 90px 28px;
+        }
+        
+        .certs-content {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 50px;
+        }
+        
+        .certs-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .cert-card {
+            background: var(--cream);
+            padding: 32px 22px;
+            border-radius: 10px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 1.5px solid transparent;
+        }
+        
+        .cert-card:hover {
+            border-color: var(--tan);
+            transform: translateY(-4px);
+            box-shadow: 0 14px 30px rgba(30, 58, 95, 0.08);
+        }
+        
+        .cert-name {
+            font-family: 'Lora', serif;
+            font-weight: 700;
+            font-size: 1.3rem;
+            color: var(--navy);
+            font-style: italic;
+            margin-bottom: 4px;
+        }
+        
+        .cert-label {
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 0.16em;
+            color: var(--terracotta-deep);
+            font-weight: 600;
+        }
+        
+        /* === SERVICES === */
+        .services {
+            background: var(--cream);
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+        
+        .service-card {
+            background: var(--paper);
+            padding: 36px 28px;
+            border-radius: 12px;
+            transition: all 0.4s ease;
+            border: 1.5px solid transparent;
+            position: relative;
+        }
+        
+        .service-card:hover {
+            border-color: var(--tan);
+            transform: translateY(-5px);
+            box-shadow: 0 20px 50px rgba(30, 58, 95, 0.08);
+        }
+        
+        .service-icon {
+            width: 56px;
+            height: 56px;
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-soft) 100%);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 22px;
+            transition: transform 0.4s ease;
+        }
+        
+        .service-card:hover .service-icon {
+            transform: rotate(-4deg) scale(1.05);
+        }
+        
+        .service-icon svg {
+            width: 26px;
+            height: 26px;
+            stroke: var(--tan);
+        }
+        
+        .service-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 12px;
+        }
+        
+        .service-card p {
+            color: var(--ink-soft);
+            font-size: 0.97rem;
+            line-height: 1.65;
+            margin-bottom: 20px;
+        }
+        
+        .service-features {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            font-size: 0.88rem;
+            color: var(--ink-soft);
+        }
+        
+        .service-features li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .service-features li::before {
+            content: '◆';
+            color: var(--tan);
+            font-size: 0.5rem;
+            flex-shrink: 0;
+        }
+        
+        /* === REVIEWS === */
+        .reviews {
+            background: var(--navy);
+            color: var(--cream);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .reviews::before {
+            content: '';
+            position: absolute;
+            top: -200px;
+            right: -200px;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(212, 163, 111, 0.1) 0%, transparent 60%);
+            border-radius: 50%;
+        }
+        
+        .reviews .section-title {
+            color: var(--cream);
+        }
+        
+        .reviews .section-title em {
+            color: var(--tan);
+        }
+        
+        .reviews .section-lead {
+            color: rgba(250, 245, 236, 0.7);
+        }
+        
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 26px;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .review-card {
+            background: rgba(250, 245, 236, 0.04);
+            border: 1px solid rgba(212, 163, 111, 0.18);
+            padding: 32px 28px;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+        }
+        
+        .review-card:hover {
+            border-color: var(--tan);
+            background: rgba(250, 245, 236, 0.06);
+            transform: translateY(-4px);
+        }
+        
+        .review-stars {
+            color: var(--tan);
+            font-size: 1rem;
+            letter-spacing: 3px;
+            margin-bottom: 18px;
+        }
+        
+        .review-text {
+            color: var(--cream);
+            font-size: 0.98rem;
+            line-height: 1.7;
+            margin-bottom: 24px;
+            font-family: 'Lora', serif;
+            font-style: italic;
+        }
+        
+        .review-author {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding-top: 18px;
+            border-top: 1px solid rgba(212, 163, 111, 0.18);
+        }
+        
+        .review-avatar {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background: var(--terracotta);
+            color: var(--cream);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-family: 'Lora', serif;
+            font-style: italic;
+        }
+        
+        .review-name {
+            font-weight: 600;
+            color: var(--cream);
+            font-size: 0.94rem;
+        }
+        
+        .review-meta {
+            font-size: 0.8rem;
+            color: rgba(250, 245, 236, 0.5);
+        }
+        
+        /* === LOCATION === */
+        .location {
+            background: var(--paper);
+        }
+        
+        .location-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.1fr;
+            gap: 60px;
+            align-items: stretch;
+        }
+        
+        .location-info-card {
+            background: var(--cream);
+            padding: 50px 44px;
+            border-radius: 12px;
+            border: 1.5px solid rgba(30, 58, 95, 0.06);
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        
+        .info-list {
+            display: flex;
+            flex-direction: column;
+            gap: 26px;
+            margin-top: 28px;
+        }
+        
+        .info-row {
+            display: flex;
+            gap: 16px;
+            align-items: flex-start;
+        }
+        
+        .info-icon {
+            width: 42px;
+            height: 42px;
+            background: var(--navy);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        
+        .info-icon svg {
+            width: 19px;
+            height: 19px;
+            stroke: var(--tan);
+        }
+        
+        .info-content h4 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.74rem;
+            font-weight: 700;
+            color: var(--terracotta-deep);
+            text-transform: uppercase;
+            letter-spacing: 0.16em;
+            margin-bottom: 5px;
+        }
+        
+        .info-content p, .info-content a {
+            font-size: 1.05rem;
+            color: var(--navy);
+            line-height: 1.5;
+        }
+        
+        .info-content a:hover {
+            color: var(--terracotta-deep);
+        }
+        
+        .location-map {
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1.5px solid rgba(30, 58, 95, 0.08);
+            min-height: 480px;
+        }
+        
+        .location-map iframe {
+            width: 100%;
+            height: 100%;
+            min-height: 480px;
+            border: 0;
+        }
+        
+        /* === FINAL CTA === */
+        .final-cta {
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-deep) 100%);
+            color: var(--cream);
+            text-align: center;
+            padding: 130px 28px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .final-cta::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 800px;
+            height: 800px;
+            background: radial-gradient(circle, rgba(212, 163, 111, 0.13) 0%, transparent 60%);
+            border-radius: 50%;
+        }
+        
+        .final-cta-content {
+            position: relative;
+            z-index: 2;
+            max-width: 720px;
+            margin: 0 auto;
+        }
+        
+        .final-cta h2 {
+            color: var(--cream);
+            font-size: clamp(2.2rem, 5vw, 3.4rem);
+            margin-bottom: 22px;
+        }
+        
+        .final-cta h2 em {
+            color: var(--tan);
+            font-style: italic;
+        }
+        
+        .final-cta p {
+            color: rgba(250, 245, 236, 0.8);
+            font-size: 1.1rem;
+            margin-bottom: 38px;
+        }
+        
+        .final-buttons {
+            display: flex;
+            gap: 14px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .final-cta .btn-outline {
+            color: var(--cream);
+            border-color: rgba(212, 163, 111, 0.4);
+        }
+        
+        .final-cta .btn-outline:hover {
+            background: var(--tan);
+            border-color: var(--tan);
+            color: var(--navy);
+        }
+        
+        /* === FOOTER === */
+        footer {
+            background: var(--navy-deep);
+            color: var(--cream);
+            padding: 70px 28px 35px;
+            border-top: 1px solid rgba(212, 163, 111, 0.18);
+        }
+        
+        .footer-grid {
+            max-width: 1280px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr;
+            gap: 60px;
+            padding-bottom: 50px;
+            border-bottom: 1px solid rgba(212, 163, 111, 0.15);
+        }
+        
+        .footer-brand .brand-name {
+            color: var(--cream);
+            font-size: 1.5rem;
+            margin-bottom: 6px;
+        }
+        
+        .footer-brand .brand-tag {
+            color: var(--tan);
+            margin-bottom: 22px;
+        }
+        
+        .footer-brand p {
+            color: rgba(250, 245, 236, 0.65);
+            font-size: 0.94rem;
+            line-height: 1.7;
+            max-width: 320px;
+        }
+        
+        .footer-section h4 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: var(--tan);
+            text-transform: uppercase;
+            letter-spacing: 0.18em;
+            margin-bottom: 18px;
+        }
+        
+        .footer-section ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        
+        .footer-section a {
+            color: rgba(250, 245, 236, 0.7);
+            font-size: 0.94rem;
+            transition: color 0.2s;
+        }
+        
+        .footer-section a:hover {
+            color: var(--tan);
+        }
+        
+        .footer-bottom {
+            max-width: 1280px;
+            margin: 30px auto 0;
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.84rem;
+            color: rgba(250, 245, 236, 0.45);
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        
+        /* === WHATSAPP FLOAT === */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 28px;
+            right: 28px;
+            width: 60px;
+            height: 60px;
+            background: var(--green);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 12px 30px rgba(37, 211, 102, 0.4);
+            z-index: 99;
+            transition: all 0.3s ease;
+        }
+        
+        .whatsapp-float::before {
+            content: '';
+            position: absolute;
+            inset: -4px;
+            border-radius: 50%;
+            border: 2px solid rgba(37, 211, 102, 0.5);
+            animation: ringPulse 2s ease-out infinite;
+        }
+        
+        @keyframes ringPulse {
+            0% { transform: scale(1); opacity: 1; }
+            100% { transform: scale(1.5); opacity: 0; }
+        }
+        
+        .whatsapp-float:hover {
+            background: #1ebe5a;
+            transform: scale(1.08);
+        }
+        
+        .whatsapp-float svg {
+            width: 30px;
+            height: 30px;
+            fill: var(--paper);
+        }
+        
+        /* === REVEAL === */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.9s ease, transform 0.9s ease;
+        }
+        
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* === RESPONSIVE === */
+        @media (max-width: 1024px) {
+            .hero-grid, .heritage-grid, .location-grid {
+                grid-template-columns: 1fr;
+                gap: 60px;
+            }
+            
+            .services-grid, .reviews-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .certs-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 40px;
+            }
+            
+            .hero-medal {
+                top: -10px;
+                right: 10px;
+                width: 80px;
+                height: 80px;
+            }
+            
+            .medal-num { font-size: 1.3rem; }
+            .heritage-emblem .big { font-size: 6rem; }
+        }
+        
+        @media (max-width: 700px) {
+            .header-inner {
+                padding: 13px 18px;
+            }
+            
+            .brand-mark {
+                width: 44px;
+                height: 44px;
+            }
+            
+            nav ul { display: none; }
+            
+            nav.is-open ul {
+                display: flex;
+                position: absolute;
+                top: 100%;
+                left: 0; right: 0;
+                flex-direction: column;
+                background: var(--paper);
+                padding: 20px 24px;
+                gap: 18px;
+                border-top: 1px solid rgba(30, 58, 95, 0.06);
+                box-shadow: 0 10px 30px rgba(30, 58, 95, 0.08);
+                align-items: flex-start;
+            }
+            
+            nav.is-open .header-cta {
+                width: 100%;
+                justify-content: center;
+            }
+            
+            .menu-toggle { display: flex; }
+            
+            section { padding: 80px 20px; }
+            .hero { padding: 110px 20px 70px; }
+            
+            .services-grid, .reviews-grid, .certs-grid, .pillars {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+            
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .whatsapp-float {
+                width: 56px;
+                height: 56px;
+                bottom: 20px;
+                right: 20px;
+            }
+            
+            .location-info-card { padding: 36px 28px; }
+            .heritage-emblem .big { font-size: 5rem; }
+            .hero-medal { top: 0; right: 10px; width: 70px; height: 70px; }
+            .medal-num { font-size: 1.1rem; }
+            .medal-text { font-size: 0.55rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="header-inner">
+        <a href="#" class="brand">
+            <div class="brand-mark">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 9l9-6 9 6v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/>
+                    <circle cx="12" cy="13" r="2"/>
+                    <path d="M12 15v3"/>
+                </svg>
+            </div>
+            <div class="brand-text">
+                <div class="brand-name">Casa Yapeyú</div>
+                <div class="brand-tag">Cerrajería · Villa Pueyrredón</div>
+            </div>
+        </a>
+        <nav>
+            <ul>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#certificaciones">Certificaciones</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#opiniones">Opiniones</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="https://wa.me/5491144106007?text=Hola%2C%20quisiera%20una%20consulta" class="header-cta">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884"/></svg>
+                    Contactar
+                </a></li>
+            </ul>
+        </nav>
+        <button class="menu-toggle" aria-label="Menú">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-grid">
+        <div>
+            <div class="hero-eyebrow">Tres generaciones de oficio</div>
+            <h1>Cerrajería con la <em>tradición</em> que tu casa merece.</h1>
+            <p class="lead">
+                Más de 165 vecinos nos eligieron y dejaron su reseña. Agentes oficiales Multilock y Panzer. Atendemos urgencias 24hs y damos la garantía escrita que solo da la experiencia.
+            </p>
+            <div class="hero-actions">
+                <a href="https://wa.me/5491144106007?text=Hola%2C%20quisiera%20una%20consulta" class="btn btn-whatsapp">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884"/></svg>
+                    Consultar por WhatsApp
+                </a>
+                <a href="tel:+541144106007" class="btn btn-outline">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+                    11 4410-6007
+                </a>
+            </div>
+            <div class="hero-badges">
+                <div class="hero-badge">
+                    <div class="badge-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    </div>
+                    <div class="badge-text">
+                        <span class="badge-title">4.8 / 5.0</span>
+                        <span class="badge-sub">165 reseñas en Google</span>
+                    </div>
+                </div>
+                <div class="hero-badge">
+                    <div class="badge-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+                    </div>
+                    <div class="badge-text">
+                        <span class="badge-title">Agente oficial</span>
+                        <span class="badge-sub">Multilock + Panzer</span>
+                    </div>
+                </div>
+                <div class="hero-badge">
+                    <div class="badge-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    </div>
+                    <div class="badge-text">
+                        <span class="badge-title">Urgencias 24hs</span>
+                        <span class="badge-sub">Todos los días</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-card-main">
+                <span class="hero-card-tag">Casa Yapeyú · Establecida en Villa Pueyrredón</span>
+                <div class="hero-card-center">
+                    <div class="key-illustration">
+                        <svg viewBox="0 0 200 80" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="40" cy="40" r="22"/>
+                            <circle cx="40" cy="40" r="6" fill="currentColor"/>
+                            <line x1="62" y1="40" x2="180" y2="40"/>
+                            <line x1="180" y1="40" x2="180" y2="55"/>
+                            <line x1="170" y1="40" x2="170" y2="50"/>
+                            <line x1="160" y1="40" x2="160" y2="55"/>
+                        </svg>
+                    </div>
+                    <div class="hero-card-quote">"Geniales en Smart Lock. Tres generaciones se nota."</div>
+                    <div class="hero-card-quote-author">— Vecino de Villa Pueyrredón</div>
+                </div>
+                <div class="hero-card-bottom">
+                    <span>Zamudio 4737</span>
+                    <span>CABA</span>
+                </div>
+            </div>
+            <div class="hero-medal">
+                <div class="medal-num">3<sup style="font-size:0.6em">ra</sup></div>
+                <div class="medal-text">Generación<br>en oficio</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="heritage" id="nosotros">
+    <div class="container">
+        <div class="heritage-grid">
+            <div class="heritage-visual reveal">
+                <div class="heritage-frame">
+                    <div class="heritage-emblem">
+                        <div class="big">CY</div>
+                        <div class="name">Casa Yapeyú</div>
+                        <div class="est">Cerrajería · Villa Pueyrredón</div>
+                    </div>
+                </div>
+            </div>
+            <div class="heritage-text reveal">
+                <div class="section-eyebrow">Nuestra historia</div>
+                <h2 class="section-title">Tres generaciones <em>cuidando</em> tu casa.</h2>
+                <p class="lead">
+                    Lo que empezó hace décadas como un pequeño taller barrial hoy es la cerrajería de referencia de Villa Pueyrredón. Heredamos el oficio, mantuvimos la honestidad y nos adaptamos a la tecnología.
+                </p>
+                <p>
+                    Trabajamos con cerraduras de alta seguridad como agentes oficiales <strong>Multilock</strong> y <strong>Panzer</strong>. Hacemos aperturas judiciales, instalamos cierrapuertas, sistemas Smart Lock y resolvemos lo que otros no pueden, porque tenemos taller propio y stock de cerraduras especiales.
+                </p>
+                <p>
+                    Y si nos llamás un domingo a la madrugada porque te quedaste afuera, también vamos.
+                </p>
+                <div class="pillars">
+                    <div class="pillar">
+                        <div class="pillar-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                        <h4>Agentes oficiales</h4>
+                        <p>Multilock y Panzer con stock propio y garantía directa de fábrica.</p>
+                    </div>
+                    <div class="pillar">
+                        <div class="pillar-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                        </div>
+                        <h4>Urgencias 24hs</h4>
+                        <p>Atendemos todo el año. Emergencia o trabajo programado.</p>
+                    </div>
+                    <div class="pillar">
+                        <div class="pillar-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+                        </div>
+                        <h4>Garantía escrita</h4>
+                        <p>Todo trabajo lleva comprobante con garantía en piezas y mano de obra.</p>
+                    </div>
+                    <div class="pillar">
+                        <div class="pillar-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l18-18M3 3l18 18"/></svg>
+                        </div>
+                        <h4>Aperturas judiciales</h4>
+                        <p>Habilitados para acompañar oficios judiciales y consorcios.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="certs" id="certificaciones">
+    <div class="container">
+        <div class="certs-content reveal">
+            <div class="section-eyebrow" style="justify-content: center;">Marcas que representamos</div>
+            <h2 class="section-title">Cerraduras <em>que conocemos</em> a fondo.</h2>
+            <p class="section-lead" style="margin: 0 auto;">No vendemos lo que no instalamos. Somos agentes oficiales de las marcas líderes en seguridad y trabajamos con todas las marcas estándar del mercado.</p>
+        </div>
+        <div class="certs-grid">
+            <div class="cert-card reveal">
+                <div class="cert-name">Multilock</div>
+                <div class="cert-label">Agente oficial</div>
+            </div>
+            <div class="cert-card reveal">
+                <div class="cert-name">Panzer</div>
+                <div class="cert-label">Agente oficial</div>
+            </div>
+            <div class="cert-card reveal">
+                <div class="cert-name">Trabex</div>
+                <div class="cert-label">Distribuidor</div>
+            </div>
+            <div class="cert-card reveal">
+                <div class="cert-name">Kallay</div>
+                <div class="cert-label">Distribuidor</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="services" id="servicios">
+    <div class="container">
+        <div class="section-header reveal">
+            <div class="section-eyebrow">Servicios</div>
+            <h2 class="section-title">Todo lo que tu puerta <em>necesita</em>.</h2>
+            <p class="section-lead">Desde un duplicado de llave hasta una cerradura blindada de alta seguridad. Atención en local y servicio a domicilio en CABA.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card reveal">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="8" cy="14" r="4"/>
+                        <line x1="10.85" y1="11.15" x2="19" y2="3"/>
+                        <line x1="18" y1="4" x2="20" y2="6"/>
+                        <line x1="15" y1="7" x2="17" y2="9"/>
+                    </svg>
+                </div>
+                <h3>Copias de llaves</h3>
+                <p>Llaves comunes, planas, dobles paletas, codificadas y con chip. Hacemos copias complejas que otros no resuelven.</p>
+                <ul class="service-features">
+                    <li>Llaves de alta seguridad</li>
+                    <li>Codificadas y transponder</li>
+                    <li>Telemandos y tarjetas</li>
+                    <li>Llaves Multilock originales</li>
+                </ul>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                        <path d="M7 11V7a5 5 0 0110 0v4"/>
+                    </svg>
+                </div>
+                <h3>Cerraduras de seguridad</h3>
+                <p>Instalación de cerraduras Multilock, Panzer y blindajes para hogares, oficinas y consorcios.</p>
+                <ul class="service-features">
+                    <li>Multilock + Panzer oficiales</li>
+                    <li>Cilindros antibumping</li>
+                    <li>Puertas blindadas</li>
+                    <li>Cerraduras motorizadas</li>
+                </ul>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="3"/>
+                        <circle cx="12" cy="12" r="3"/>
+                        <path d="M12 9V7M12 17v-2"/>
+                    </svg>
+                </div>
+                <h3>Smart Lock</h3>
+                <p>Sistemas digitales y biométricos para hogares y oficinas. Asesoramiento e instalación profesional.</p>
+                <ul class="service-features">
+                    <li>Cerraduras electrónicas</li>
+                    <li>Lectores biométricos</li>
+                    <li>Sistemas con tarjeta y código</li>
+                    <li>Integración domótica</li>
+                </ul>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        <path d="M9 12l2 2 4-4"/>
+                    </svg>
+                </div>
+                <h3>Aperturas urgentes</h3>
+                <p>Te quedaste sin entrar o se trabó la cerradura. Vamos a tu domicilio y abrimos sin dañar la puerta.</p>
+                <ul class="service-features">
+                    <li>Departamentos y casas</li>
+                    <li>Aperturas judiciales</li>
+                    <li>Cerraduras de seguridad</li>
+                    <li>Cajas fuertes</li>
+                </ul>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 9l9-6 9 6v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/>
+                        <path d="M9 22V12h6v10"/>
+                    </svg>
+                </div>
+                <h3>Cierrapuertas</h3>
+                <p>Colocación, regulación y mantenimiento de cierrapuertas hidráulicos para edificios y comercios.</p>
+                <ul class="service-features">
+                    <li>Hidráulicos y mecánicos</li>
+                    <li>Regulación y ajuste</li>
+                    <li>Reemplazo de unidades</li>
+                    <li>Service preventivo</li>
+                </ul>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="4" y="3" width="16" height="18" rx="2"/>
+                        <line x1="9" y1="9" x2="15" y2="9"/>
+                        <line x1="9" y1="13" x2="15" y2="13"/>
+                        <line x1="9" y1="17" x2="13" y2="17"/>
+                    </svg>
+                </div>
+                <h3>Consorcios y comercios</h3>
+                <p>Mantenimiento de cerraduras y accesos para edificios y locales. Atención prioritaria con cuenta corriente.</p>
+                <ul class="service-features">
+                    <li>Edificios residenciales</li>
+                    <li>Locales comerciales</li>
+                    <li>Cuenta corriente</li>
+                    <li>Service mensual</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="reviews" id="opiniones">
+    <div class="container">
+        <div class="section-header reveal">
+            <div class="section-eyebrow" style="color: var(--tan);">Lo que dicen</div>
+            <h2 class="section-title">165 vecinos <em>nos eligieron</em>.</h2>
+            <p class="section-lead">Reseñas verificadas en Google. Atendemos en Villa Pueyrredón y zona norte de CABA.</p>
+        </div>
+        <div class="reviews-grid">
+            <div class="review-card reveal">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"Los llamé en una emergencia. Estuvieron muy atentos. Llegaron rápido y muy amables. Me sacaron de un apuro. ¡Súper recomendable!"</p>
+                <div class="review-author">
+                    <div class="review-avatar">M</div>
+                    <div>
+                        <div class="review-name">Vecino verificado</div>
+                        <div class="review-meta">Villa Pueyrredón · Hace 1 mes</div>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card reveal">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"Son verdaderos genios. Resolvieron mi problema con el reemplazo de Smart Lock rápido y a un buen precio. Profesionales en serio. Ya hace tiempo que están en Villa Pueyrredón."</p>
+                <div class="review-author">
+                    <div class="review-avatar">L</div>
+                    <div>
+                        <div class="review-name">Cliente verificado</div>
+                        <div class="review-meta">CABA · Hace 2 meses</div>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card reveal">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"Excelente servicio, atendieron rápido, vinieron al toque. La atención del muchacho que vino fue impecable. Buen precio."</p>
+                <div class="review-author">
+                    <div class="review-avatar">N</div>
+                    <div>
+                        <div class="review-name">Cliente verificado</div>
+                        <div class="review-meta">Villa Pueyrredón · Hace 3 meses</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="location" id="contacto">
+    <div class="container">
+        <div class="section-header reveal">
+            <div class="section-eyebrow">Visitanos</div>
+            <h2 class="section-title">Estamos en <em>Zamudio 4737</em>.</h2>
+            <p class="section-lead">Pasá por el local en Villa Pueyrredón o llamanos para coordinar atención a domicilio.</p>
+        </div>
+        <div class="location-grid">
+            <div class="location-info-card reveal">
+                <div class="section-eyebrow">Información de contacto</div>
+                <div class="info-list">
+                    <div class="info-row">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/>
+                                <circle cx="12" cy="9" r="2.5"/>
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <h4>Dirección</h4>
+                            <p>Zamudio 4737<br>Villa Pueyrredón, CABA</p>
+                        </div>
+                    </div>
+                    <div class="info-row">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <h4>Teléfono</h4>
+                            <a href="tel:+541144106007">11 4410-6007</a>
+                        </div>
+                    </div>
+                    <div class="info-row">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884"/></svg>
+                        </div>
+                        <div class="info-content">
+                            <h4>WhatsApp</h4>
+                            <a href="https://wa.me/5491144106007">+54 9 11 4410-6007</a>
+                        </div>
+                    </div>
+                    <div class="info-row">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M12 6v6l4 2"/>
+                            </svg>
+                        </div>
+                        <div class="info-content">
+                            <h4>Horarios</h4>
+                            <p>Lun a Vie: 9–13hs / 16–20hs<br>Sábados: 10–14hs<br>Urgencias 24hs</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="location-map reveal">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284!2d-58.4970!3d-34.5822!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcb64564ec29ad%3A0x54888b788c7a7aff!2sCasa%20Yapey%C3%BA!5e0!3m2!1ses!2sar!4v1735000000000" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="final-cta">
+    <div class="final-cta-content">
+        <h2 class="reveal">¿Necesitás un <em>cerrajero</em>?</h2>
+        <p class="reveal">Llamanos, escribinos por WhatsApp o pasá por el local. Te atendemos como atendimos siempre.</p>
+        <div class="final-buttons reveal">
+            <a href="https://wa.me/5491144106007?text=Hola%2C%20quisiera%20una%20consulta" class="btn btn-whatsapp">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884"/></svg>
+                Escribir por WhatsApp
+            </a>
+            <a href="tel:+541144106007" class="btn btn-outline">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+                Llamar al 11 4410-6007
+            </a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="footer-grid">
+        <div class="footer-brand">
+            <div class="brand-name">Casa Yapeyú</div>
+            <div class="brand-tag">Cerrajería · Tres generaciones</div>
+            <p>Cerrajería de confianza en Villa Pueyrredón. Agentes oficiales Multilock y Panzer. Aperturas judiciales, Smart Lock, urgencias 24 horas.</p>
+        </div>
+        <div class="footer-section">
+            <h4>Servicios</h4>
+            <ul>
+                <li><a href="#servicios">Copias de llaves</a></li>
+                <li><a href="#servicios">Cerraduras de seguridad</a></li>
+                <li><a href="#servicios">Smart Lock</a></li>
+                <li><a href="#servicios">Aperturas urgentes</a></li>
+                <li><a href="#servicios">Consorcios</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Información</h4>
+            <ul>
+                <li><a href="#nosotros">Nuestra historia</a></li>
+                <li><a href="#certificaciones">Certificaciones</a></li>
+                <li><a href="#opiniones">Opiniones</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Contacto</h4>
+            <ul>
+                <li><a href="tel:+541144106007">11 4410-6007</a></li>
+                <li><a href="https://wa.me/5491144106007">WhatsApp</a></li>
+                <li>Zamudio 4737</li>
+                <li>Villa Pueyrredón, CABA</li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>© 2026 Casa Yapeyú · Todos los derechos reservados</span>
+        <span>Villa Pueyrredón · CABA · Buenos Aires</span>
+    </div>
+</footer>
+
+<a href="https://wa.me/5491144106007?text=Hola%2C%20quisiera%20una%20consulta" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) entry.target.classList.add('visible');
+        });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    
+    const menuToggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('header nav');
+    if (menuToggle && nav) {
+        menuToggle.addEventListener('click', () => nav.classList.toggle('is-open'));
+        nav.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => nav.classList.remove('is-open'));
+        });
+    }
+</script>
+
+</body>
+</html>
